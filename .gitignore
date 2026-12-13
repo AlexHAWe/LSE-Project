@@ -1,0 +1,22 @@
+# Claude / AI tooling
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Office temp / lock files
+~$*
+*.tmp
+
+# LibreOffice lock files
+.~lock*
